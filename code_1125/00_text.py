@@ -1,0 +1,10 @@
+"""
+@Author  : 金少龙
+@Company : ai2026
+@Date    : 2026/11/25 10:46
+@Desc    : 
+@Version : 1.0
+"""
+
+count = eval("1+2+6")
+print(count)
